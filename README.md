@@ -2,27 +2,29 @@
 
 A community-made utility mod for **Over the Hill** (also written as **OverTheHill**), by **Danjuan Erwang (蛋卷儿王)**. ShanYe Navigator is known as **山野领航** in Chinese.
 
-[简体中文说明](README.zh-CN.md) · [English and Chinese feature guide](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc2/FEATURE-GUIDE.txt) · [Report a problem](SUPPORT.md)
+[简体中文说明](README.zh-CN.md) · [English and Chinese feature guide](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc3/FEATURE-GUIDE.txt) · [Report a problem](SUPPORT.md)
 
-## Download 3.1.1 RC2
+## Download 3.1.1 RC3
 
-[**Download the full Windows x64 package**](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc2/ShanYe-Navigator-3.1.1-RC2-Offline-BepInEx-x64.zip) · [Release notes and SHA-256 checksums](https://github.com/bohedandan/ShanYe-Navigator/releases/tag/v3.1.1-rc2) · [Older releases](https://github.com/bohedandan/ShanYe-Navigator/releases)
+[**Download the full Windows x64 package**](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc3/ShanYe-Navigator-3.1.1-RC3-Offline-BepInEx-x64.zip) · [Release notes and SHA-256 checksums](https://github.com/bohedandan/ShanYe-Navigator/releases/tag/v3.1.1-rc3) · [Older releases](https://github.com/bohedandan/ShanYe-Navigator/releases)
 
-This prerelease targets **Over the Hill 26.12.16_0e67476** (Steam build **27479565**). Pick the release that matches your game. The ZIP includes the bilingual installer, BepInEx 6 IL2CPP x64 and offline Unity 6000.0.75 libraries. Use one loader at a time.
+This prerelease supports only **Over the Hill 26.12.22_4754739** (Steam build **27598189**). The ZIP includes the bilingual installer, BepInEx 6 IL2CPP x64 and offline Unity 6000.0.75 libraries. Use one loader at a time.
 
-## What's new
+Still on Steam build **27479565**? Use [3.1.1 RC2](https://github.com/bohedandan/ShanYe-Navigator/releases/tag/v3.1.1-rc2). If you updated the game to **27598189**, extract the RC3 ZIP to a new folder and run **Install / Update** with the game closed. Your settings and saves can stay in place.
 
-- The hydraulic gauge, shop descriptions, purchase and fitting buttons, and driving prompts follow the menu language. Enable hydraulics, then buy and install the upgrade at a mechanic.
-- The controls and help pages share the same Chinese tuning labels. Nearby places and animals, mission types, key prompts, action results and common installation errors have Chinese descriptions.
-- The winter build adds route traces, water warnings, a fuel estimate, tire fitting and experimental camping visuals. The game handles accessory stacking. ShanYe provides layout, scaling and presets.
+## What's new in RC3
 
-**Validation** covers isolated builds, UI simulations, installer checks and simulated peer messages. In-game text rendering, driving and cross-PC multiplayer still need player feedback.
+- Updated the installer and mod for the December 22 game hotfix. RC2 will report a build mismatch on this version of the game.
+- Updated seven location IDs used by nearby searches, including Silver Peak, Ford Mountain and Lake View. Results use the names for your selected language.
+- Kept the localized Real Nights and Lights 1.4.0, Hydraulics 0.2.1 and OVH Render Optimizer 0.1.14. The package includes all three components.
+
+**Validation** covered 36 offline test groups and 13 installer scenarios, including an upgrade from RC2 and checks for mismatched builds. A Steam single-player test reached Emerald Lake. Runtime logs showed an engine RPM reading, with the minimap and accessory lighting active. Long drives and cross-PC multiplayer remain untested.
 
 ## Feature instructions
 
 Every feature page has **How to use** at the top. Search in English or Chinese. Select a tuning item before opening help to focus on that entry. **Back to controls** or **Esc** returns to your previous position.
 
-The [bilingual guide](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc2/FEATURE-GUIDE.txt) covers 71 general topics and 131 tuning entries. [Release history](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc2/RELEASE-HISTORY.txt) covers 34 revisions and is also available at the bottom of Settings.
+The [bilingual guide](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc3/FEATURE-GUIDE.txt) covers 71 general topics and 131 tuning entries. [Release history](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc3/RELEASE-HISTORY.txt) covers 35 revisions and is also available at the bottom of Settings.
 
 ## Install or update
 
@@ -39,8 +41,9 @@ The manager and in-game menu include English. Select **English / 中文** at the
 ## Main tools
 
 - Searchable in-menu instructions for each feature page, in English and Chinese.
-- Minimap, player markers, driving instruments, FPS and latency display.
-- Portable mechanic, saved-vehicle switching, owned accessories and installed community liveries.
+- Minimap, player markers, driving instruments, route traces, water warnings, estimated fuel use, FPS and latency display.
+- Portable mechanic, saved-vehicle switching, tire fitting, owned accessories and installed community liveries.
+- Experimental trailer and tent visuals.
 - Side-specific accessories, layout editing, copies and saved presets.
 - Transmission tuning, manual neutral and related vehicle options.
 - Native-room team tools, gathering requests, gear approvals and accessory and paint sharing.
@@ -61,7 +64,7 @@ Previously saved custom bindings take precedence. Other bindings can be reviewed
 
 ## Multiplayer
 
-Create rooms through the game. To share layouts, tires, trailers or tents, the host and participating players should use the same revision (`20261222-311-locale-rc2`). A guest can preview visuals alone. Only the host can approve changes to multiplayer tire grip and diameter. Room size follows the game. Trailers have no collision or towing load.
+Create rooms through the game. To share layouts, tires, trailers or tents, the host and participating players should use the same revision (`20261222-311-hotfix-rc3`). A guest can preview visuals alone. Only the host can approve changes to multiplayer tire grip and diameter. Room size follows the game. Trailers have no collision or towing load.
 
 ## Uninstall and save backup
 

@@ -1,3 +1,14 @@
+# ShanYe Navigator 3.1.1 RC3
+
+Windows x64 prerelease for **Over the Hill 26.12.22_4754739**, Steam build **27598189** only. Revision `20261222-311-hotfix-rc3`. [中文说明](README.zh-CN.md)
+
+- Updated the mod and installer for the December 22 hotfix. Players on Steam build 27479565 should continue using [RC2](https://github.com/bohedandan/ShanYe-Navigator/releases/tag/v3.1.1-rc2).
+- Updated seven location IDs in the English and Chinese nearby search results, including Silver Peak, Ford Mountain and Lake View.
+- Retained the localized Real Nights and Lights 1.4.0, Hydraulics 0.2.1 and OVH Render Optimizer 0.1.14. The [bilingual guide](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc3/FEATURE-GUIDE.txt) has 202 entries. The [release history](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc3/RELEASE-HISTORY.txt) covers 35 revisions.
+- Use the same RC3 package on the host and participating clients. Room capacity follows the game.
+
+Offline validation covered 36 test groups and 13 installer scenarios, including upgrading from RC2, rejecting a mismatched build and preserving settings. A Steam single-player test reached Emerald Lake. Runtime logs showed an engine RPM reading, with the minimap and accessory lighting active. Long drives and cross-PC multiplayer remain untested.
+
 # ShanYe Navigator 3.1.1 RC2
 
 Windows x64 prerelease for **Over the Hill 26.12.16_0e67476**, Steam build **27479565**. Revision `20261222-311-locale-rc2`. [中文说明](README.zh-CN.md)
