@@ -1,3 +1,14 @@
+# ShanYe Navigator 3.1.1 RC2
+
+Windows x64 prerelease for **Over the Hill 26.12.16_0e67476**, Steam build **27479565**. Revision `20261222-311-locale-rc2`. [中文说明](README.zh-CN.md)
+
+- Localized the hydraulic gauge, mechanic shop and prompts in the integrated component. Updated Chinese tuning controls, action results, nearby places and animals, missions, keyboard and controller prompts, and installer diagnostics.
+- Unified the names used in controls and 202 bilingual help entries. The in-menu history now includes 34 revisions. Preserved stored key codes, presets and the English language option.
+- This package also includes the winter changes since the previous GitHub release. The game handles stacked decorations. ShanYe adds side-aware layouts, route traces, water warnings, a fuel estimate, tire fitting, and experimental trailer and tent visuals.
+- Use RC2 on the host and participating clients for shared features. The host controls tire physics. Save backup and deletion in the manager cover all local slots under the selected account.
+
+Offline validation covered 36 test groups and 11 synthetic installation scenarios, including upgrades from 3.1.0 and 3.1.1 RC1. Actual in-game rendering and multiplayer remain unverified. [Full bilingual history](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc2/RELEASE-HISTORY.txt)
+
 # ShanYe Navigator 3.0.9 RC1
 
 Windows x64 prerelease for Over the Hill **26.11.19_CB94FA2** (Steam build **26790649**). Revision `20261126-rc1-native-rooms`.

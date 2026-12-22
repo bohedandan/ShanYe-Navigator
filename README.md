@@ -2,41 +2,37 @@
 
 A community-made utility mod for **Over the Hill** (also written as **OverTheHill**), by **Danjuan Erwang (蛋卷儿王)**. ShanYe Navigator is known as **山野领航** in Chinese.
 
-## Download
+[简体中文说明](README.zh-CN.md) · [English and Chinese feature guide](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc2/FEATURE-GUIDE.txt) · [Report a problem](SUPPORT.md)
 
-**3.0.9 RC1** is the Windows x64 prerelease for Over the Hill **26.11.19_CB94FA2**, Steam build **26790649**. The full ZIP includes the bilingual installer, BepInEx and the matching offline Unity libraries. [Download the full ZIP](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.0.9-rc1/ShanYe-Navigator-3.0.9-RC1-Offline-BepInEx-x64.zip) · [Release notes and checksums](https://github.com/bohedandan/ShanYe-Navigator/releases/tag/v3.0.9-rc1)
+## Download 3.1.1 RC2
 
-Running an older game build? Each previous release lists the build it supports. [All releases](https://github.com/bohedandan/ShanYe-Navigator/releases)
+[**Download the full Windows x64 package**](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc2/ShanYe-Navigator-3.1.1-RC2-Offline-BepInEx-x64.zip) · [Release notes and SHA-256 checksums](https://github.com/bohedandan/ShanYe-Navigator/releases/tag/v3.1.1-rc2) · [Older releases](https://github.com/bohedandan/ShanYe-Navigator/releases)
 
-## What's new in 3.0.9 RC1
+This prerelease targets **Over the Hill 26.12.16_0e67476** (Steam build **27479565**). Pick the release that matches your game. The ZIP includes the bilingual installer, BepInEx 6 IL2CPP x64 and offline Unity 6000.0.75 libraries. Use one loader at a time.
 
-- The game sets the room limit. This release removes the expansion plugin, its controls and its shortcuts. Team gathering, gear approvals and accessory and paint sharing remain available in native rooms.
-- Inventory, currency and saving now use the updated game's profile data. In-game backups follow the active account once the game's save migration finishes. The installer lists both Steam account saves and legacy locations and asks you to choose when it finds more than one.
-- Hydraulics now reads the profile name from its new location.
+## What's new
 
-Tested on one Windows PC by updating from 3.0.8 RC2, launching through Steam and entering Emerald Lake in single player. The vehicle, minimap and dashboard appeared. Both the team menu and the home shortcuts were checked for removal of the expansion controls. Extended driving, live hydraulics and cross-PC multiplayer still need player testing. The revision tested was `20261126-rc1-native-rooms`.
+- The hydraulic gauge, shop descriptions, purchase and fitting buttons, and driving prompts follow the menu language. Enable hydraulics, then buy and install the upgrade at a mechanic.
+- The controls and help pages share the same Chinese tuning labels. Nearby places and animals, mission types, key prompts, action results and common installation errors have Chinese descriptions.
+- The winter build adds route traces, water warnings, a fuel estimate, tire fitting and experimental camping visuals. The game handles accessory stacking. ShanYe provides layout, scaling and presets.
+
+**Validation** covers isolated builds, UI simulations, installer checks and simulated peer messages. In-game text rendering, driving and cross-PC multiplayer still need player feedback.
 
 ## Feature instructions
 
-Every feature page has **How to use** at the top. Read the current page or search all help in English or Chinese. Select a tuning item before opening help to focus its instructions. Use **Back to controls** or **Esc** to return to the previous page position.
+Every feature page has **How to use** at the top. Search in English or Chinese. Select a tuning item before opening help to focus on that entry. **Back to controls** or **Esc** returns to your previous position.
 
-The English feature guide covers 58 topics and 142 tuning entries. The release history covers 30 versions and revisions. Both are downloadable on the release page and searchable in the mod in English or Chinese.
-
-## Requirements
-
-- Windows x64 and Over the Hill build **26.11.19_CB94FA2** (Steam build **26790649**).
-- This package includes the BepInEx x64 loader and required distribution files.
-- BepInEx is the supported loader for this release. Do not install two loaders together.
+The [bilingual guide](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc2/FEATURE-GUIDE.txt) covers 71 general topics and 131 tuning entries. [Release history](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.1.1-rc2/RELEASE-HISTORY.txt) covers 34 revisions and is also available at the bottom of Settings.
 
 ## Install or update
 
 1. Exit the game.
 2. Extract the entire ZIP to a folder. Do not run the manager from inside the archive.
-3. Open **山野领航-安装更新卸载-ShanYe-Setup.exe** (the installer with the ShanYe icon). Keep the accompanying `程序文件` folder beside it; its name is required by the installer.
+3. Open **山野领航-安装更新卸载-ShanYe-Setup.exe** (the installer with the ShanYe icon). Keep the accompanying `程序文件` folder beside it. The installer needs that folder name.
 4. Let the manager detect the game, or browse to the folder containing `over the hill.exe`.
 5. Click **Install / Update** and wait for completion, then start the game through Steam.
 
-The same button supports first installation and updates. Existing language, key bindings, HUD preferences and appearance presets are retained. If the installer reports an unsupported game build, report the message rather than forcing files into place.
+The same button supports first installation and updates. Existing language, key bindings, HUD preferences and appearance presets are retained. If the installer reports an unsupported game build, stop and report the message.
 
 The manager and in-game menu include English. Select **English / 中文** at the top of the menu. Internal package names and original legal notices are retained for compatibility and attribution.
 
@@ -45,13 +41,13 @@ The manager and in-game menu include English. Select **English / 中文** at the
 - Searchable in-menu instructions for each feature page, in English and Chinese.
 - Minimap, player markers, driving instruments, FPS and latency display.
 - Portable mechanic, saved-vehicle switching, owned accessories and installed community liveries.
-- Accessory stacking, layout editing, copies and saved presets.
+- Side-specific accessories, layout editing, copies and saved presets.
 - Transmission tuning, manual neutral and related vehicle options.
 - Native-room team tools, gathering requests, gear approvals and accessory and paint sharing.
 - Weather/time controls, accessory lighting, night settings, hydraulics and performance options.
 - Configurable keyboard/controller bindings and saved preferences.
 
-Availability depends on the current scene, ownership, host permissions and enabled settings. Multiplayer synchronization and late-join interactions still require cross-machine testing. Voice and text chat are not included. Whole-vehicle scaling is not included; accessory scaling remains available.
+Availability depends on the current scene, ownership, host permissions and enabled settings. Multiplayer synchronization and late-join interactions still require cross-machine testing. Voice and text chat are not included. Scaling applies to accessories only.
 
 ## Default shortcuts
 
@@ -65,15 +61,15 @@ Previously saved custom bindings take precedence. Other bindings can be reviewed
 
 ## Multiplayer
 
-Create and join rooms through the game's own multiplayer menu. Update the host and teammates to the same helper release to use gathering, gear approvals and appearance sharing. The updater removes the expansion plugin shipped with earlier versions. Use a native room for RC1 sessions.
+Create rooms through the game. To share layouts, tires, trailers or tents, the host and participating players should use the same revision (`20261222-311-locale-rc2`). A guest can preview visuals alone. Only the host can approve changes to multiplayer tire grip and diameter. Room size follows the game. Trailers have no collision or towing load.
 
 ## Uninstall and save backup
 
-Exit the game, run the manager and choose **Uninstall**. Save backup is available separately. **Back up & delete** removes local game progress and is not needed for normal installation, updating or uninstalling. Only the latest save backup is retained.
+Exit the game and choose **Uninstall** in the manager. You can install, update or uninstall without deleting saves. **Back up all slots** keeps only the latest backup. **Back up & delete all** affects **every local slot** of the selected account, up to five. Keep your own copy before replacing a backup. The game's active slot and account-wide Steam achievements have different scopes.
 
 ## Report a problem
 
-Open an issue with the mod version, game build, single-player/host/client role, player count, steps and a screenshot. For crashes or loading problems, include `BepInEx/LogOutput.log` from the game directory. Review logs for private names and local paths before posting. Mention other installed mods.
+See [SUPPORT.md](SUPPORT.md). For a missing translation, include a screenshot, language, menu path, game version and mod revision. Remove personal information first.
 
 ## Credits and license
 
@@ -85,4 +81,4 @@ Open an issue with the mod version, game build, single-player/host/client role, 
 - ExtraGears reference/adaptation: **kaleLetendre**.
 - BepInEx, MinHook and other dependencies retain their original authorship and licenses.
 
-Original portions are distributed under the included **ShanYe Navigator Personal Use License 1.0**. This is a binary-distribution repository, not an open-source license grant. Third-party licenses remain applicable; full notices are included in the package. This is an unofficial mod and is not affiliated with the game developers or Steam.
+Original portions are distributed under the included **ShanYe Navigator Personal Use License 1.0**. This is a binary-distribution repository, not an open-source license grant. Third-party licenses remain applicable. Full notices are included in the package. This is an unofficial mod and is not affiliated with the game developers or Steam.
