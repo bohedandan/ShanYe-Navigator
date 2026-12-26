@@ -1,3 +1,16 @@
+# ShanYe Navigator 3.2.0 Preview 1
+
+[Windows x64 preview](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.2.0-preview1/ShanYe-Navigator-3.2.0-Preview1-Offline-BepInEx-x64.zip) for **Over the Hill 26.12.22_4754739**, Steam build **27598189**. Revision `20261226-320-preview1`. [中文说明](README.zh-CN.md) · [Release notes](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.2.0-preview1/RELEASE-NOTES.md) · [Checksums](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.2.0-preview1/SHA256SUMS.txt)
+
+- Search from any page by English or Chinese name, alias or tuning ID. Use the arrow keys and Enter to open controls. Returning restores the previous search, filters and scroll position. Existing shortcut bindings take priority over Ctrl + F.
+- Pin up to nine shortcuts on Home. Recent entries stay in memory for the session. Garage, Explore, Convoy and Camp bring related controls together.
+- Open linked controls from Page help. Gathering invitations and gear requests now appear at the bottom of the open menu. The mod checks that a queued reply still matches a valid invitation.
+- Room size follows the game. Use this same revision on the host and all participating clients. [3.1.1 RC3](https://github.com/bohedandan/ShanYe-Navigator/releases/tag/v3.1.1-rc3) remains available for the same Steam build.
+
+Download [MENU-GUIDE.html](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.2.0-preview1/MENU-GUIDE.html) and open the saved file in a browser. Explore 218 menu entries and 60 offline images without starting the game. The [bilingual guide](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.2.0-preview1/FEATURE-GUIDE.txt) has 202 help entries. The [release history](https://github.com/bohedandan/ShanYe-Navigator/releases/download/v3.2.0-preview1/RELEASE-HISTORY.txt) covers 36 revisions.
+
+Offline checks covered 38 test groups, a simulated fresh install and a simulated RC3 upgrade. One actual RC3 upgrade also preserved all 34 configuration files. Both menu languages were tested in a stand-in renderer. In-game input, rendering, driving and live multiplayer remain untested for Preview 1.
+
 # ShanYe Navigator 3.1.1 RC3
 
 Windows x64 prerelease for **Over the Hill 26.12.22_4754739**, Steam build **27598189** only. Revision `20261222-311-hotfix-rc3`. [中文说明](README.zh-CN.md)
@@ -33,22 +46,22 @@ A real upgrade from 3.0.8 RC2 reached Emerald Lake in single player. The vehicle
 # ShanYe Navigator 3.0.8 RC2
 
 For Over the Hill **26.11.06_db90b37 / Steam build 26489201**, Windows x64, BepInEx only.
-Revision: **20261114-rc2-menu-input**. This is a prerelease.
+Revision **20261114-rc2-menu-input**. This is a prerelease.
 
 ## Changes
 
-- Updated room-creation hooks for the new game network library. Kept the official networking library and the existing 8/16-player options; ordinary four-player mode remains available.
+- Updated room-creation hooks for the new game network library. Kept the official networking library and the existing 8/16-player options. Ordinary four-player mode remains available.
 - Added 29 searchable release-history entries in English and Chinese. Open Display & Settings > Display & Keys and scroll to the bottom.
 - Added a recognizable bilingual installer filename and ShanYe icon. Main buttons show Chinese and English.
-- Fixed the missing tuning-preset name/path inputs. Invalid files are rejected before saving; importing does not apply settings to the vehicle.
+- Fixed the missing tuning-preset name/path inputs. Invalid files are rejected before saving. Importing does not apply settings to the vehicle.
 - Added native UI pointer isolation while the mod menu is open after finding that language-dialog clicks could also select a map in the background.
 - Kept the matching offline Unity library cache, saved preferences and existing accessory presets.
 
 ## Install or update
 
-Exit the game, extract the complete ZIP and run **山野领航-安装更新卸载-ShanYe-Setup.exe**. Keep the adjacent **程序文件** folder. Detect/browse to the folder containing `over the hill.exe`, choose **Install / Update**, and start through Steam. Existing users should update directly; do not uninstall first.
+Exit the game, extract the complete ZIP and run **山野领航-安装更新卸载-ShanYe-Setup.exe**. Keep the adjacent **程序文件** folder. Detect/browse to the folder containing `over the hill.exe`, choose **Install / Update**, and start through Steam. Existing users should update directly. Do not uninstall first.
 
-Default keys: **Insert** for the menu, **End** to disable the mod, **Ctrl+F5** for the FPS optimizer. Saved bindings take precedence. Select **English / 中文** at the top of the menu. Do not use **Back up & delete** for an ordinary update: that option clears game progress.
+By default, use **Insert** for the menu, **End** to disable the mod, **Ctrl+F5** for the FPS optimizer. Saved bindings take precedence. Select **English / 中文** at the top of the menu. Do not use **Back up & delete** for an ordinary update. That option clears game progress.
 
 ## Validation and limits
 
@@ -62,7 +75,7 @@ Voice, text chat and whole-vehicle scaling remain removed. Accessory position, r
 
 ## Credits and feedback
 
-Menu and integration: **Danjuan Erwang (蛋卷儿王)**. FPS optimizer: **Putao Ban Dasuan (葡萄拌大蒜)**. Real Nights and Lights: **SquidFromWish**. Hydraulics: **Jonathon**. OverTheHillUnlimited: **t04glovern / Nathan Glover**. ExtraGears reference/adaptation: **kaleLetendre**. Original licences and further notices are included; this is a binary-distribution project, not an open-source licence grant.
+Menu and integration by **Danjuan Erwang (蛋卷儿王)**. FPS optimizer by **Putao Ban Dasuan (葡萄拌大蒜)**. Real Nights and Lights by **SquidFromWish**. Hydraulics by **Jonathon**. OverTheHillUnlimited by **t04glovern / Nathan Glover**. ExtraGears reference/adaptation by **kaleLetendre**. Original licences and further notices are included. This project distributes binaries without granting an open-source licence.
 
 Report bugs in this repository's Issues with the game/mod version, role, player count, steps and screenshot. For crashes, attach `BepInEx/LogOutput.log` after checking it for private names and local paths. Do not upload credentials or personal saves.
 
@@ -72,7 +85,7 @@ Report bugs in this repository's Issues with the game/mod version, role, player 
 # In-menu help candidate - November 10, 2026
 
 ShanYe Navigator 3.0.7 RC4 - In-menu help update
-November 10, 2026 | Candidate revision: 20261110-rc4-help1
+November 10, 2026 | Candidate revision 20261110-rc4-help1
 
 Added How to use on all 11 feature pages. Read the current page or search all help entries in English or Chinese. Selecting a tuning item first focuses its instructions. Use Back to controls or Esc to return without changing the previous page's scroll position.
 
@@ -80,30 +93,30 @@ The guide contains 60 topic summaries and 142 tuning-catalogue entries. It expla
 
 Existing RC4 users must run Install / Update to receive the help update. The offline Unity cache and installer remain included and unchanged. This update does not change gameplay, multiplayer protocol, configuration format or dependencies.
 
-Validation: builds and 791 game/Unity references passed, alongside isolated help checks, menu geometry, archive integrity and synthetic install/update/uninstall checks. Installed on the project owner's machine with existing settings and save-file hashes preserved. Actual in-game help rendering/input and full 16-player acceptance remain pending.
+Builds and 791 game/Unity references passed, alongside isolated help checks, menu geometry, archive integrity and synthetic install/update/uninstall checks. Installed on the project owner's machine with existing settings and save-file hashes preserved. Actual in-game help rendering/input and full 16-player acceptance remain pending.
 
-Known limitation: tuning-preset import currently lacks a file-path input; the guide identifies this rather than claiming it works. Existing save/load/export actions are separate.
+Tuning-preset import currently lacks a file-path input. The guide documents this limitation. Existing save/load/export actions are separate.
 
-BepInEx x64; game build 26.10.30_426818b / Steam build 26326013.
-Voice, text chat and whole-vehicle scaling remain removed; accessory scaling is retained.
+BepInEx x64 for game build 26.10.30_426818b / Steam build 26326013.
+Voice, text chat and whole-vehicle scaling remain removed. Accessory scaling is retained.
 
 
 ---
 
 RC4 offline-library packaging update - 2026-11-09
 
-The installer validates versioned dependencies from its package metadata: Unity engine version, required archive modules, loader/runtime/plugin presence and hashes, and loader cache/source compatibility. Custom cache/source configurations are reported before any changes, rather than overwritten. The manager no longer treats a matching main DLL as proof that dependencies are healthy.
+The installer validates versioned dependencies using package metadata. Checks cover the Unity engine version, required archive modules, loader/runtime/plugin presence and hashes, and loader cache/source compatibility. Custom cache/source configurations are reported before any changes, rather than overwritten. The manager no longer treats a matching main DLL as proof that dependencies are healthy.
 
 This complete installer includes the Unity 6000.0.75 base-library archive. Install / Update copies it to BepInEx/unity-libs/6000.0.75.zip and repairs missing or damaged copies. With the normal BepInEx cache/source configuration, the loader uses this file instead of downloading it on first startup.
 
 Exit the game, fully extract this package and run ShanYe-Manager.exe -> Install / Update, even if RC4 is already installed. No separate repair package is needed. Keep the inner Unity ZIP intact. Interface generation still runs and can take time.
 
-Mod/loader binaries, game fingerprint checks, saved settings and multiplayer protocol are unchanged. Custom loader cache/source paths may need separate review. This removes one Unity-library download dependency; Steam/multiplayer and unrelated services still require their usual connectivity.
+Mod/loader binaries, game fingerprint checks, saved settings and multiplayer protocol are unchanged. Custom loader cache/source paths may need separate review. This removes one Unity-library download dependency. Steam/multiplayer and unrelated services still require their usual connectivity.
 
 The libraries come from the known working local BepInEx cache. ZIP integrity and all 73 extracted DLLs were checked. The matching loader's cached-library method passed isolated checks. Startup on the affected player's machine and full 16-player multiplayer acceptance remain pending.
 
-Original endpoint: https://unity.bepinex.dev/libraries/6000.0.75.zip
-Archive SHA256: 53C15D574B129486F71F93825677983787E7242AED98D083D3DB93B87A985655
+Original endpoint https://unity.bepinex.dev/libraries/6000.0.75.zip
+Archive SHA256 53C15D574B129486F71F93825677983787E7242AED98D083D3DB93B87A985655
 Unity/BepInEx materials retain their respective rights and terms. Existing package licenses/notices remain applicable.
 
 
@@ -121,7 +134,7 @@ This update focuses on loading and expanded-session stability.
 
 Managed builds, reference checks, 314 local capacity/layout fixture checks, archive integrity and isolated installation/update/uninstall checks passed. The RC4 package was installed on the project owner's machine and single-player loading was confirmed working.
 
-**Not yet accepted:** real full 16-player sessions, cross-machine synchronization, late-join interactions and long multiplayer sessions. Local fixtures do not replace real-player testing.
+**Pending real-player validation** includes full 16-player sessions, cross-machine synchronization, late-join interactions and long multiplayer sessions. Local fixtures do not replace real-player testing.
 
 Replace the RC1/RC2/RC3 test packages with this RC4 build. This is a prerelease, not a fully accepted stable release.
 
@@ -129,4 +142,4 @@ Replace the RC1/RC2/RC3 test packages with this RC4 build. This is a prerelease,
 
 Exit the game, extract the complete ZIP, open ShanYe-Manager.exe, select/detect the game folder, choose Install / Update and start the game through Steam. Keep the accompanying program folder beside the manager. See README.txt in the ZIP for details.
 
-Game build: 26.10.30_426818b / Steam 26326013. Loader: BepInEx x64. Revision: 20261108-rc4-singleplayer.
+Game build 26.10.30_426818b / Steam 26326013. BepInEx x64 revision 20261108-rc4-singleplayer.
